@@ -8,3 +8,15 @@
  *
  * Consider organizing styles into separate files for maintainability.
  */
+p { 
+  font-family: Verdana, Geneva, Tahoma, sans-serif; 
+  font-size: 10;
+  margin: 33px;
+}
+
+body {
+  margin: 33px;
+}
+h1 {
+  font-weight: bold;
+}
