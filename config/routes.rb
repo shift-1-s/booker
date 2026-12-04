@@ -1,9 +1,5 @@
 Rails.application.routes.draw do
-  # get 'books' => "books#index"
-  # get "books/show"
-  # get "books/edit"
   root 'homes#top'
-  # post 'books' => 'books#create'
   resources :books
   # Define your application routes per the DSL in https://guides.rubyonrails.org/routing.html
 
