@@ -8,15 +8,53 @@
  *
  * Consider organizing styles into separate files for maintainability.
  */
-p { 
-  font-family: Verdana, Geneva, Tahoma, sans-serif; 
-  font-size: 10;
-  margin: 33px;
+ body {
+  margin: 30px;
+  color: #333;
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
 }
 
-body {
-  margin: 33px;
+p ,td{ 
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+  font-size: 13px;
+  margin: 30px;
 }
+
+td{
+  padding: 0 8px 6px 8px;
+}
+
+th{
+  padding: 0 8px 10px 8px;
+  font-size: 13px;
+}
+
 h1 {
   font-weight: bold;
+  font-size: 1.7em;
 }
+
+h2 {
+  font-weight: bold;
+  font-size: 1.1em;
+}
+
+.new{
+  margin-top: 13px;
+}
+
+.new_text {
+  margin: 0;
+}
+
+.link_text a{
+  display: inline-block;
+  font-size: 13px;
+  color: #333;
+  margin-top: 10px;
+}
+
+.link_top, .link_index a{
+  color: #333;
+}
+

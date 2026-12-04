@@ -3,17 +3,16 @@
 
 <%= form_with model: @book do |f| %>
 
-    <P>Title</p>
+    <P class="new_text">Title</p>
     <%= f.text_field :title %>
-  <div>
-    <p>Body</p>
+  <div class="new">
+    <p class="new_text">Body</p>
     <%= f.text_area :body %>
   </div>
-  <div>
+  <div class="new">
     <%= f.submit 'Update book' %>
   </div>
-
-<p>
+  <div class= "link_text">
   <span>
     <%= link_to 'Show', book_path(@book) %>
   </span>
@@ -21,7 +20,7 @@
   <span>
     <%= link_to 'Back', books_path %>
   </span>
-</p>
+  </div>
 <% end %>
 
 <% end %>
