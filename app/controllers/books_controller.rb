@@ -6,8 +6,10 @@ class BooksController < ApplicationController
 
   def create
     book = Book.new(book_params)
-    book.save
+    if book.save
+    flash[:notice] = "Posted successfully!"
     redirect_to book_path(book)
+    end
   end
 
   def show
@@ -20,15 +22,19 @@ class BooksController < ApplicationController
 
   def update
     book = Book.find(params[:id])
-    book.update(book_params)
-    redirect_to book_path(book.id)
+    if book.update(book_params)
+      flash[:notice] = "Updated successfully!"
+      redirect_to book_path(book.id)
+    end
   end
 
 
   def destroy
     book = Book.find(params[:id])
-    book.destroy
-    redirect_to '/books'
+    if book.destroy
+      flash[:notice] = "Deleted successfully!"
+      redirect_to '/books'
+    end
   end
 
 
