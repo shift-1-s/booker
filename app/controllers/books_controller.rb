@@ -5,10 +5,13 @@ class BooksController < ApplicationController
   end
 
   def create
-    book = Book.new(book_params)
-    if book.save
-    flash[:notice] = "Posted successfully!"
-    redirect_to book_path(book)
+    @book = Book.new(book_params)
+    if @book.save
+      flash[:notice] = "Posted successfully!"
+      redirect_to book_path(@book.id)
+    else
+      @books = Book.all
+      render :index, status: :unprocessable_entity
     end
   end
 
@@ -21,10 +24,12 @@ class BooksController < ApplicationController
   end
 
   def update
-    book = Book.find(params[:id])
-    if book.update(book_params)
+    @book = Book.find(params[:id])
+    if @book.update(book_params)
       flash[:notice] = "Updated successfully!"
-      redirect_to book_path(book.id)
+      redirect_to book_path(@book.id)
+    else
+      render :edit, status: :unprocessable_entity
     end
   end
 

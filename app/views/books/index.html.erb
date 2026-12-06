@@ -25,6 +25,15 @@
 </table>
 
 <h2>NEW BOOK</h2>
+<% if @book.errors.any? %>
+  <%= pluralize(@book.errors.count, "error") %occurred> 
+    <ul>
+      <% @book.errors.full_messages.each do |message| %>
+        <li><%= message %></li>
+      <% end %>
+    </ul>
+<% end %>
+
 <%= form_with model: @book do |f| %>
   <p class="new_text">Title</p>
   <%= f.text_field :title %>
