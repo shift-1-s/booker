@@ -2,12 +2,16 @@
 <h1>Editing Book</h1>
 
 <% if @book.errors.any? %>
-  <%= pluralize(@book.errors.count, "error") %> occurred
-    <ul>
-      <% @book.errors.full_messages.each do |message| %>
-        <li><%= message %></li>
-      <% end %>
-    </ul>
+  <div class=error_ex > 
+    <h4>
+      <%= pluralize(@book.errors.count, "error") %> occurred
+    </h4>
+      <ul>
+        <% @book.errors.full_messages.each do |message| %>
+          <li><%= message %></li>
+        <% end %>
+      </ul>
+  </div>
 <% end %>
 
 <%= form_with model: @book, url: book_path(@book.id), method: :patch do |f| %>
