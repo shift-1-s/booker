@@ -61,6 +61,7 @@ h2 {
 .error_ex {
   width: 400px;
   font-size: 13px;
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
   border: 2px solid #e20c21;
   color: #333;
   background-color: #f1efef;
@@ -75,3 +76,12 @@ h2 {
   padding: 1%;
 }
 
+.error_ex ul {
+  margin: 30px;
+}
+
+.notice {
+  color: green;
+  font-size: 13px;
+  margin-left: 30px;
+}
